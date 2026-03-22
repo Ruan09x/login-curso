@@ -1,0 +1,142 @@
+/* Importando fontes com personalidades diferentes */
+@import url('https://fonts.googleapis.com/css2?family=Syncopate:wght@700&family=Montserrat:wght@300;500&family=Space+Grotesk:wght@300;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {  
+    body {
+    margin: 0;
+    padding: 0;
+    /* Camada escura + Caminho da imagem */
+    background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.9)), 
+                url('tela/imagem/Gemini_Generated_Image_ky8747ky8747ky87.png'); /* NOME DO SEU ARQUIVO AQUI */
+    
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    background-color: #000; /* Cor de fundo caso a imagem falhe */
+    
+    height:200vh;
+    display: flex;
+    align-items: center; 
+    justify-content: flex-end; 
+    padding-right: 8%;
+}
+    /* Fundo com a sua foto e um filtro de contraste */
+    background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.9)), 
+                      url('/tela/imagem/Gemini_Generated_Image_ky8747ky8747ky87.png');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    height: 100vh;
+    display: flex;
+    align-items: center; 
+    justify-content: flex-end; 
+    padding-right: 8%;
+}
+
+/* Área do Login - Container principal */
+.login-area {
+    background: #ffffff;
+    padding: 60px; /* Aumentado para dar mais luxo */
+    border-radius: 2px; /* Bordas retas passam mais seriedade/profissionalismo */
+    width: 480px; /* Aumentado para melhor leitura */
+    box-shadow: 25px 25px 0px rgba(0, 0, 0, 0.2); /* Sombra sólida moderna */
+    border-left: 10px solid #1a1a1a; /* Detalhe lateral de impacto */
+}
+
+/* Título: Fonte 'Syncopate' (Estilo tecnológico/musical) */
+.login-area h2 {
+    font-family: 'Syncopate', sans-serif;
+    font-size: 38px;
+    color: #1a1a1a;
+    margin-bottom: 15px;
+    letter-spacing: -2px;
+    text-transform: uppercase;
+}
+
+.login-area p {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 16px;
+    color: #888;
+    margin-bottom: 50px;
+    font-weight: 300;
+}
+
+/* Espaçamento entre os blocos de input */
+.input-block {
+    margin-bottom: 35px; /* Espaço bem definido entre Usuário e Senha */
+}
+
+/* Labels: Fonte 'Space Grotesk' (Moderna e geométrica) */
+.input-block label {
+    display: block;
+    font-family: 'Space Grotesk', sans-serif;
+    font-weight: 700;
+    font-size: 14px;
+    color: #1a1a1a;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+/* Inputs: Maiores e mais limpos */
+.input-block input {
+    width: 100%;
+    padding: 18px 0;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 18px; /* Texto que o usuário digita fica grande */
+    color: #333;
+    background: transparent;
+    border: none;
+    border-bottom: 2px solid #e0e0e0;
+    outline: none;
+    transition: all 0.3s ease;
+}
+
+.input-block input:focus {
+    border-bottom: 2px solid #1a1a1a;
+    padding-left: 10px; /* Efeito sutil de deslocamento ao focar */
+}
+
+/* Botão: Grande e com fonte de impacto */
+.btn-submit {
+    width: 100%;
+    padding: 22px;
+    background: #1a1a1a;
+    color: white;
+    font-family: 'Space Grotesk', sans-serif;
+    font-weight: 700;
+    font-size: 18px;
+    text-transform: uppercase;
+    letter-spacing: 4px;
+    border: none;
+    cursor: pointer;
+    transition: all 0.4s;
+    margin-top: 10px;
+}
+
+.btn-submit:hover {
+    background: #444;
+    letter-spacing: 6px; /* Efeito visual de expansão */
+}
+
+.footer-link {
+    display: block;
+    text-align: center;
+    margin-top: 30px;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 13px;
+    color: #aaa;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.footer-link:hover {
+    color: #1a1a1a;
+}

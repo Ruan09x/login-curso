@@ -13,7 +13,7 @@ body {
     padding: 0;
     /* Camada escura + Caminho da imagem */
     background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.9)), 
-                url('tela/imagem/Gemini_Generated_Image_ky8747ky8747ky87.png'); /* NOME DO SEU ARQUIVO AQUI */
+                url('/tela/imagem/unnamed\ \(1\).jpg'); /* NOME DO SEU ARQUIVO AQUI */
     
     background-size: cover;
     background-position: center;
